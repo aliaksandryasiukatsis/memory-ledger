@@ -98,6 +98,6 @@ Python-функция проекции в Chroma требует дополнит
 
 | Слой | Репозиторий | Зона ответственности |
 | --- | --- | --- |
-| **1. Журнал фактов во времени** | [memory-ledger](https://github.com/alexandryasukaitisss-cmd/memory-ledger) | Append-only журнал SQLite, источники, смена `A → B → A`, откат конфликтов и отзыв фактов |
-| **2. Поиск с проверкой прав** | [mempalace-retrieval](https://github.com/alexandryasukaitisss-cmd/mempalace-retrieval) | Проверка области доступа до ранжирования, Reciprocal Rank Fusion, отсев устаревших фактов и отказ при слабом совпадении |
-| **3. Контракт векторного пространства** | [embedding-contract](https://github.com/alexandryasukaitisss-cmd/embedding-contract) | Защита от тихого смешивания векторов разных моделей (локальная Ollama Gemma и опциональный Gemini) |
+| **1. Журнал фактов во времени** | [memory-ledger](https://github.com/aliaksandryasiukatsis/memory-ledger) | Append-only журнал SQLite, источники, смена `A → B → A`, откат конфликтов и отзыв фактов |
+| **2. Поиск с проверкой прав** | [mempalace-retrieval](https://github.com/aliaksandryasiukatsis/mempalace-retrieval) | Проверка области доступа до ранжирования, Reciprocal Rank Fusion, отсев устаревших фактов и отказ при слабом совпадении |
+| **3. Контракт векторного пространства** | [embedding-contract](https://github.com/aliaksandryasiukatsis/embedding-contract) | Защита от тихого смешивания векторов разных моделей (локальная Ollama Gemma и опциональный Gemini) |
